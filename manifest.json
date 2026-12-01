@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Conflict of Heroes Sandbox",
+  "short_name": "CoH Sandbox",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#202720",
+  "theme_color": "#202720",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
