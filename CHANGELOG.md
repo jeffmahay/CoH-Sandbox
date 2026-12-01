@@ -1,5 +1,9 @@
 # CoH Sandbox changelog
 
+## 0.2.2
+- Five Mission 1 profiles from Master v5.2, finite hit pools and effects, mission CAPs, VP and scheduled deployment.
+- Full database, satchel movement/scoring, entry action timing, hidden damage, terrain audit and browser tests remain pending.
+
 ## 0.2.1
 - Map counter selection, selected outline, exact-variant scenario-local printed stat profiles and draft combat rating calculator.
 - Manual legality and rating overrides remain. JavaScript syntax checked; device testing pending.
