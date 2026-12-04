@@ -1,4 +1,4 @@
-const CACHE='coh-sandbox-0.10.2';
+const CACHE='coh-sandbox-0.10.3';
 const ASSETS=['./index.html','./manifest.json','./icon.svg','./version.json'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('coh-sandbox-')&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));
