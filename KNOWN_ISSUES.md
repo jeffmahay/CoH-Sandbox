@@ -9,3 +9,5 @@
 - Preserve localStorage coh.maps.v1 and existing battle saves; inspect schemas and obtain sanitized fixtures before migration.
 - Prior backlog: group route overlap/congestion, complex elevation LOS, artillery drift, mobile/offline verification, multi-board.
 - Full repository tree and exact 0.10.4-to-0.10.5 changes not yet inventoried.
+
+Phase B branch: privateScreen dialog guard fixed and isolated live-function tests pass. Full hot-seat browser privacy, immediate mid-action revelation, existing regression suites and secret deployment integration remain unverified. Existing mandatory facing and secretSetup functions are already called by turn/start respectively; prior backlog descriptions should not be interpreted as absence of implementation.
