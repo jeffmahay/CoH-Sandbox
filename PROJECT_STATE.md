@@ -13,3 +13,6 @@ E: fortifications, obstacles, multiboard/Mission 7, remaining missions, official
 0.10.5 preview: current source contains hidden group movement, deferred revelation facing, intrinsic sniper Concealed Fire and smoke markers. Exact differences from 0.10.4 not yet audited; do not infer completion.
 ## Handoff
 Read four docs, verify current HEAD and application baseline, resume Phase B unless audit blockers require attention. Use exact final commit SHA supplied in handoff message. No gameplay changes in this documentation batch.
+
+## Phase B batch 1 (feature branch phase-b-concealment)
+Removed unrelated dialog API guard from privateScreen; mandatory facing and secret setup callbacks now run without showModal. Added tests/phase-b-privacy.cjs. Baseline reproduced pending facing without dialog support. Three inline scripts parsed with Function; new test executed via JS harness with fs/path/assert stubs: 8 equality assertions passed plus extraction guard. Native Node, existing suites and browser not run. Main and release version unchanged; do not deploy yet. Next: immediate revelation timing, recon handover and rules source verification.
