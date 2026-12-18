@@ -1,0 +1,29 @@
+name: UI preview
+on:
+  push:
+    branches: [feature/ui-redesign]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package playable preview
+        run: |
+          mkdir -p preview
+          cp index.html manifest.json icon.svg sw.js preview/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CoH-UI-preview
+          path: preview/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install browser test tools
+        run: |
+          npm install --no-save --package-lock=false playwright
+          npx playwright install --with-deps chromium
+      - name: Browser smoke checks
+        run: node tests/ui-preview.cjs
