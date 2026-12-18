@@ -14,3 +14,5 @@ Status labels: official (source verified), approved house, experimental, unresol
 - Testing Ground hidden snipers are a custom training configuration, not official mission deployment.
 
 Source verified: SoS3 v70 printed p21 §§11.1–11.7: hidden units have no facing until revealed; recon requires immediate placement and owner facing before attack; reveal and hit rolls each allow up to 2 CAP. p22 §11.8 grants snipers V07; card V07 says either battle die result of 1 reveals. Group and reroll interpretation remains unresolved.
+
+Provisional implementation, not confirmed official interpretation: group sniper V07 uses finalized battle dice (after NCO reroll), shared group attack roll applies to each eligible hidden sniper. V07 and NCO card text do not explicitly resolve interaction. Do not treat as certified until reviewed.
