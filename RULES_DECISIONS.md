@@ -12,3 +12,5 @@ Status labels: official (source verified), approved house, experimental, unresol
 - Aircraft min-max movement, hard turns and off-board rally recovery: experimental, not certified.
 - Transport/towing, horse rules, mortar HE and field-gun standardization: prior design discussions; consult exact approved rulings before implementation.
 - Testing Ground hidden snipers are a custom training configuration, not official mission deployment.
+
+Source verified: SoS3 v70 printed p21 §§11.1–11.7: hidden units have no facing until revealed; recon requires immediate placement and owner facing before attack; reveal and hit rolls each allow up to 2 CAP. p22 §11.8 grants snipers V07; card V07 says either battle die result of 1 reveals. Group and reroll interpretation remains unresolved.
