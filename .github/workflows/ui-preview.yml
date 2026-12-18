@@ -13,7 +13,7 @@ jobs:
       - name: Package playable preview
         run: |
           mkdir -p preview
-          cp index.html manifest.json icon.svg sw.js preview/
+          cp index.html manifest.json icon.svg sw.js version.json preview/
       - uses: actions/upload-artifact@v4
         with:
           name: CoH-UI-preview
