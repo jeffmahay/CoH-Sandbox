@@ -4,7 +4,7 @@ const http=require('node:http'),fs=require('node:fs'),path=require('node:path');
 (async()=>{
  const server=http.createServer((req,res)=>{
   const name=new URL(req.url,'http://localhost').pathname.slice(1)||'index.html';
-  if(!['index.html','manifest.json','icon.svg','sw.js'].includes(name)){res.writeHead(404);return res.end()}
+  if(!['index.html','manifest.json','icon.svg','sw.js','version.json'].includes(name)){res.writeHead(404);return res.end()}
   res.setHeader('Content-Type',name.endsWith('.js')?'text/javascript':name.endsWith('.html')?'text/html':name.endsWith('.svg')?'image/svg+xml':'application/json');
   res.end(fs.readFileSync(path.join(process.cwd(),name)));
  });
@@ -26,9 +26,9 @@ const http=require('node:http'),fs=require('node:fs'),path=require('node:path');
  assert.ok(box&&box.width>0&&box.height>0,id+' visible');
  assert.ok(box.y>=-1&&box.y+box.height<=viewport.height+2,id+' within viewport');
  }
- const before=await page.locator('#world polygon[data-q]').first().getAttribute('points');
+ const before=await page.locator('#world').getAttribute('transform');
  await page.getByRole('button',{name:'Rotate battlefield'}).click();
- assert.notEqual(await page.locator('#world polygon[data-q]').first().getAttribute('points'),before);
+ assert.notEqual(await page.locator('#world').getAttribute('transform'),before);
  assert.deepEqual(errors,[]);
  await page.close();
  console.log('PASS',viewport);
